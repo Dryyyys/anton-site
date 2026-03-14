@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Антон Лебедев — легенда</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Inter',sans-serif;
+margin:0;
+color:#333;
+overflow-x:hidden;
+
+background:linear-gradient(120deg,#ffffff,#e8f3ff,#d5e9ff);
+background-size:300% 300%;
+animation:bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%}
+100%{background-position:100% 50%}
+}
+
+.container{
+width:1100px;
+margin:auto;
+padding:50px 20px;
+}
+
+.hero{
+display:flex;
+align-items:center;
+gap:60px;
+}
+
+.hero-text{
+flex:1;
+font-size:18px;
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+}
+
+.dance{
+width:260px;
+animation:tiktokDance 2s infinite ease-in-out;
+}
+
+@keyframes tiktokDance{
+0%{transform:rotate(-10deg) translateY(0)}
+25%{transform:rotate(10deg) translateY(-20px)}
+50%{transform:rotate(-10deg) translateY(0)}
+75%{transform:rotate(10deg) translateY(-20px)}
+100%{transform:rotate(-10deg) translateY(0)}
+}
+
+.big-list{
+font-size:24px;
+line-height:1.7;
+}
+
+/* таблица */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th,td{
+border:1px solid #cfe4ff;
+padding:12px;
+}
+
+th{
+background:#e7f2ff;
+}
+
+/* кнопки */
+
+button{
+background:#1b7be0;
+color:white;
+border:none;
+padding:14px 30px;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+margin-top:10px;
+}
+
+button:hover{
+background:#0f63be;
+}
+
+/* мяч */
+
+#ball{
+position:fixed;
+font-size:50px;
+pointer-events:none;
+}
+
+/* popup */
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+justify-content:center;
+align-items:center;
+}
+
+.popupContent{
+background:white;
+padding:40px;
+border-radius:10px;
+text-align:center;
+}
+
+/* конфетти */
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh) rotate(720deg);
+}
+}
+
+/* фейерверк */
+
+.firework{
+position:fixed;
+width:5px;
+height:5px;
+border-radius:50%;
+}
+
+/* мем */
+
+.meme{
+margin-top:20px;
+padding:20px;
+background:#f3f8ff;
+border-radius:10px;
+font-size:20px;
+text-align:center;
+}
+
+.level{
+font-size:30px;
+font-weight:700;
+color:#1b7be0;
+}
+
+/* режим лысины */
+
+.baldMode{
+filter:brightness(1.8) contrast(1.5);
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="container hero">
+
+<div class="hero-text">
+
+<h1>Антон Лебедев — человек, легенда, мем</h1>
+
+<p>
+Сегодня Антону исполняется <b>22 года</b>.
+Учёные до сих пор спорят: человек ли он или
+экспериментальный искусственный интеллект,
+обученный на StackOverflow и мемах.
+</p>
+
+<p>
+За свою жизнь Антон:
+</p>
+
+<ul>
+
+<li>закончил бакалавриат по программированию</li>
+
+<li>освоил теннис и иногда даже попадает по мячу</li>
+
+<li>починил примерно 47 компьютеров одним лишь взглядом</li>
+
+<li>знает мемы раньше, чем они появляются в интернете</li>
+
+<li>прожил 2 месяца в "Речушке"</li>
+
+</ul>
+
+</div>
+
+<div class="hero-image">
+
+<img src="anton.png" class="dance" id="anton">
+
+</div>
+
+</div>
+
+
+<div class="container">
+
+<h2>Факты об Антоне</h2>
+
+<table>
+
+<tr>
+<th>Характеристика</th>
+<th>Описание</th>
+</tr>
+
+<tr>
+<td>Возраст</td>
+<td>22</td>
+</tr>
+
+<tr>
+<td>Работа</td>
+<td>Внедрение и поддержка IT систем</td>
+</tr>
+
+<tr>
+<td>Спорт</td>
+<td>Теннис</td>
+</tr>
+
+<tr>
+<td>IQ</td>
+<td>увеличивается на +5 за каждый мем</td>
+</tr>
+
+<tr>
+<td>Особенность</td>
+<td>отражающая лысина</td>
+</tr>
+
+<tr>
+<td>Будущее</td>
+<td>Свадьба осенью</td>
+</tr>
+
+</table>
+
+</div>
+
+
+<div class="container">
+
+<h2>Почему стоит общаться с Антоном</h2>
+
+<ul class="big-list">
+
+<li>Знает все мемы</li>
+<li>Может приготовить 20 тыс. версий котлет</li>
+<li>В трудную минуту всегда пришлёт своё фото на унитазе</li>
+<li>Добрый и юморной</li>
+<li>Мечтает убить каждого котёнка и собачку на Земле</li>
+
+</ul>
+
+</div>
+
+<div class="container">
+
+<h2>🤖 AI генератор мемов</h2>
+
+<button onclick="generateMeme()">Создать мем</button>
+
+<div class="meme" id="memeBox"></div>
+
+</div>
+
+
+<div class="container">
+
+<h2>🧑‍🦲 Режим лысины</h2>
+
+<button onclick="baldMode()">Включить отражение лысины</button>
+
+</div>
+
+
+<div class="container" style="text-align:center;margin-top:80px">
+
+<h2>От подарка вас отделяет всего один клик 🥳</h2>
+
+<button onclick="gift()" style="font-size:20px;padding:18px 40px">
+Получить подарок 🎁
+</button>
+
+</div>
+
+
+<div class="popup" id="popup">
+
+<div class="popupContent">
+
+<h2>🎁 Подарок активирован</h2>
+
+<p>💵 Проверьте счёт вашей банковской карты 💵</p>
+
+<button onclick="closePopup()">Закрыть</button>
+
+</div>
+
+</div>
+
+<div id="ball">🎾</div>
+
+
+<script>
+
+let level=1
+
+function levelUp(){
+
+level++
+
+document.getElementById("level").innerText="Уровень Антона: "+level
+
+}
+
+/* AI мемы */
+
+const part1=[
+"Антон лебедев",
+"Мама Антона заходит в комнату",
+"Серега просит поиграть в танки",
+"Лебедь рыгнул и вдруг",
+"Когда дедлайн вчера"
+]
+
+const part2=[
+"Антоху это не ебет",
+"приняли ислам",
+"начался нереальны дэбчик",
+"рыгнул так что ахуел он в край",
+"а тот дристал 10 лет"
+]
+
+function generateMeme(){
+
+let meme=part1[Math.floor(Math.random()*part1.length)]+" — "+part2[Math.floor(Math.random()*part2.length)]
+
+document.getElementById("memeBox").innerText=meme
+
+}
+
+/* режим лысины */
+
+function baldMode(){
+
+document.body.classList.toggle("baldMode")
+
+}
+
+/* конфетти */
+
+function confetti(){
+
+for(let i=0;i<120;i++){
+
+let conf=document.createElement("div")
+
+conf.className="confetti"
+
+conf.style.left=Math.random()*100+"vw"
+
+conf.style.background="hsl("+Math.random()*360+"deg,80%,60%)"
+
+conf.style.animationDuration=2+Math.random()*3+"s"
+
+document.body.appendChild(conf)
+
+setTimeout(()=>conf.remove(),5000)
+
+}
+
+}
+
+/* фейерверк */
+
+function firework(){
+
+for(let i=0;i<60;i++){
+
+let f=document.createElement("div")
+
+f.className="firework"
+
+f.style.left="50vw"
+f.style.top="50vh"
+
+f.style.background="hsl("+Math.random()*360+"deg,100%,50%)"
+
+let angle=Math.random()*2*Math.PI
+let dist=100+Math.random()*200
+
+f.animate([
+{transform:"translate(0,0)"},
+{transform:`translate(${Math.cos(angle)*dist}px,${Math.sin(angle)*dist}px)`}
+],{duration:1200})
+
+document.body.appendChild(f)
+
+setTimeout(()=>f.remove(),1200)
+
+}
+
+}
+
+/* подарок */
+
+function gift(){
+
+document.getElementById("popup").style.display="flex"
+
+confetti()
+firework()
+
+}
+
+/* popup */
+
+function closePopup(){
+
+document.getElementById("popup").style.display="none"
+
+}
+
+/* мяч */
+
+const ball=document.getElementById("ball")
+
+let x=200
+let y=200
+let dx=4
+let dy=3
+
+function moveBall(){
+
+x+=dx
+y+=dy
+
+if(x>window.innerWidth-50||x<0) dx*=-1
+if(y>window.innerHeight-50||y<0) dy*=-1
+
+ball.style.left=x+"px"
+ball.style.top=y+"px"
+
+requestAnimationFrame(moveBall)
+
+}
+
+moveBall()
+
+</script>
+
+</body>
+</html>
